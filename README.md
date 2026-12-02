@@ -59,5 +59,3 @@ The complete project report is available in the `documentation` folder.
 
 
 
-Wokwi
-
